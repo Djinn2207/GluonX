@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="GluonX">
+  <defs>
+    <linearGradient id="gA" gradientUnits="userSpaceOnUse" x1="-200" y1="0" x2="200" y2="0">
+      <stop offset="0" stop-color="#3b5bc4"/><stop offset="1" stop-color="#a77bf5"/>
+    </linearGradient>
+    <linearGradient id="gB" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="-200" y2="0">
+      <stop offset="0" stop-color="#3b5bc4"/><stop offset="1" stop-color="#a77bf5"/>
+    </linearGradient>
+  </defs>
+  
+  <g transform="translate(256 256)">
+    <!-- lama A: lente appuntita (da 1) che forma un anello (da 3) -->
+    <g transform="rotate(-45)">
+      <path d="M-200 0 Q0 -74 200 0 Q0 74 -200 0Z" fill="none" stroke="url(#gA)" stroke-width="15" stroke-linejoin="miter" stroke-miterlimit="10"/>
+      <path d="M-168 0 Q0 -36 168 0 Q0 36 -168 0Z" fill="none" stroke="url(#gA)" stroke-width="6" stroke-linejoin="round" opacity=".55"/>
+    </g>
+    <!-- lama B -->
+    <g transform="rotate(45)">
+      <path d="M-200 0 Q0 -74 200 0 Q0 74 -200 0Z" fill="none" stroke="url(#gB)" stroke-width="15" stroke-linejoin="miter" stroke-miterlimit="10"/>
+      <path d="M-168 0 Q0 -36 168 0 Q0 36 -168 0Z" fill="none" stroke="url(#gB)" stroke-width="6" stroke-linejoin="round" opacity=".55"/>
+    </g>
+    <!-- tre quark al centro -->
+    <circle cx="0" cy="-20" r="11" fill="#14161a"/><circle cx="0" cy="-20" r="8" fill="#8a9bff"/>
+    <circle cx="-18" cy="12" r="11" fill="#14161a"/><circle cx="-18" cy="12" r="8" fill="#8a9bff"/>
+    <circle cx="18" cy="12" r="11" fill="#14161a"/><circle cx="18" cy="12" r="8" fill="#8a9bff"/>
+  </g>
+</svg>
