@@ -1,6 +1,7 @@
-<p align="center"><img src="assets/logo.svg" alt="GluonX logo" width="140"></p>
+<p align="center"><img src="assets/logo.svg" alt="GluonX logo" width="280"></p>
 
 # GluonX
+### *Pronounced "gloo-ON-iks"*
 
 **All your games in one place.** A free game launcher for Windows, in English and Italian.
 
@@ -27,3 +28,8 @@ Thanks to [RecompLauncher](https://recomplauncher.com) for the recomp catalog, t
 ---
 
 GluonX does not include or download games or BIOS files, and is not affiliated with any of the projects or companies mentioned.
+
+
+![Rust](https://img.shields.io/badge/Rust-54.7%25-dea584)
+![TypeScript](https://img.shields.io/badge/TypeScript-35.4%25-3178c6)
+![CSS](https://img.shields.io/badge/CSS-9.4%25-663399)
