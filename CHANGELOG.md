@@ -1,4 +1,32 @@
 # Changelog
+
+## [0.11.0] - 2026-12-09
+
+### Added
+- App right-click menu, replacing the WebView one (Back, Reload, Inspect): in text fields it offers Cut, Copy, Paste and Select all, on selected text it offers Copy, and elsewhere nothing appears. It uses the style of the app's popups, so it follows theme and colors. The Library card menu stays its own. In development, Shift + right-click still opens the WebView menu.
+- Library: custom order. Drag a card to the spot you want (a bar shows where it will land, the grid scrolls at the edges, `Esc` cancels). The order starts from what you see at that moment, with a "Custom" entry in the Sort menu and an "Undo" that restores the previous order. The order is saved in the settings (`game_order`), also works with filters on, new games go to the end, and you can go back to A–Z, Most played or Last played whenever you like. Saved views also remember "Custom".
+- Overlay › System › Audio, without administrator privileges: output volume and mute, default output selection, microphone volume and mute, per-application volume and mute (like the Windows mixer, with system sounds).
+- New `launcher-audio` crate (Windows only, Core Audio/COM, `unsafe` confined to `win.rs` and `policy.rs`). Switching the output uses `IPolicyConfig`, an interface Microsoft does not document: if a Windows version changes it, only that button stops working.
+
+### Changed
+- The overlay is a full-screen page with a darkened background, Steam-style: clock, session and "Exit game" at the top left, game title in the center, "Back to game" at the top right, icon dock at the bottom. Panels are windows you drag by the title bar, they can stay open together and remember position and state when the overlay reopens (before, it was a bar centered at the top).
+- Overlay › System: removed power plan and Game Mode.
+- Daemon protocol is now version 25 (system state and actions with audio): the old daemon restarts by itself.
+- GPU overlay is read-only: removed power limit and clock cap, which required administrator privileges. Load, temperature, video memory, power, clock and fan remain.
+- The overlay now takes focus (keyboard and mouse); `Esc` closes it and focus returns to the game. Pinned elements (HUD) stay click-through.
+- Game 3D settings: removed the NVIDIA driver text about administrator privileges and backup (it was not correct in general).
+
+### Fixed
+- Missing "In game": games with a direct executable (added by hand, emulators, executable chosen in the profile) never reported their start and stayed on "starting"; now they show as running as soon as the process starts.
+- Path-based tracker: if the game was already running before being started from the launcher, after 10 seconds without new processes it adopts it instead of failing to recognize it; the maximum start wait goes from 180 to 300 seconds and the close tolerance from 15 to 30 seconds (games that go through an internal launcher or restart).
+- Audio mixer: programs with several processes (Discord, browsers) appear once, and volume/mute apply to all of their processes.
+- Microphone mute is also applied to the default communications device, with a check that the driver accepted it.
+- Running games: the interface now resyncs with the daemon on open, after a reconnection and when the window returns to the foreground, so a missed event no longer leaves the game as "not running".
+- Game settings: NVIDIA driver reads run on a separate thread, the graphics card list has an 8-second wait limit, and system commands (PowerShell) are terminated after 20 seconds instead of waiting forever. An empty graphics card list is no longer remembered.
+
+### Removed
+- Commands `gpu_set_power`, `gpu_reset_power`, `gpu_set_clock_cap`, `gpu_reset_clock_cap` (interface and Tauri). Per-game power and clock on the game page are unchanged.
+
 ## [0.10.0] - 2026-12-09
 
 ### Added
