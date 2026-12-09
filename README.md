@@ -30,6 +30,6 @@ Thanks to [RecompLauncher](https://recomplauncher.com) for the recomp catalog, t
 GluonX does not include or download games or BIOS files, and is not affiliated with any of the projects or companies mentioned.
 
 
-![Rust](https://img.shields.io/badge/Rust-54.7%25-dea584)
-![TypeScript](https://img.shields.io/badge/TypeScript-35.4%25-3178c6)
-![CSS](https://img.shields.io/badge/CSS-9.4%25-663399)
+![Rust](https://img.shields.io/badge/Rust-55.0%25-dea584)
+![TypeScript](https://img.shields.io/badge/TypeScript-35.2%25-3178c6)
+![CSS](https://img.shields.io/badge/CSS-8.9%25-663399)
