@@ -23,11 +23,16 @@
 
   <p>
     <a href="#features">Features</a> &nbsp;&middot;&nbsp;
+    <a href="#screenshots">Screenshots</a> &nbsp;&middot;&nbsp;
     <a href="#installation">Installation</a> &nbsp;&middot;&nbsp;
     <a href="#credits">Credits</a> &nbsp;&middot;&nbsp;
     <a href="https://github.com/Djinn2207/GluonX/issues">Report a Bug</a>
   </p>
 </div>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d5253363-b0aa-4ac1-9e0a-20d89303fcba" alt="GluonX preview" width="720">
+</p>
 
 ---
 
@@ -55,9 +60,46 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <strong>In-Game Overlay</strong><br>
+      Access session stats, live GPU metrics, per-game NVIDIA 3D driver settings, per-app audio controls, and DualShock/DualSense mapping without leaving your game.
+    </td>
+    <td width="50%" valign="top">
       <strong>Customizable Themes &amp; Colors</strong><br>
       Personalize the launcher's look and feel with custom themes and accent colors tailored to your setup.
+    </td>
+  </tr>
+</table>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/images/gluonx_library.png" alt="GluonX Unified Game Library"><br>
+      <sub><strong>Unified Game Library</strong></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/images/gluonx_emulators.png" alt="GluonX Emulators View"><br>
+      <sub><strong>Emulators</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/images/gluonx_recomps.png" alt="GluonX PC Recomps Catalog"><br>
+      <sub><strong>PC Recomps</strong></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/images/gluonx_customization.png" alt="GluonX Themes and Customization"><br>
+      <sub><strong>Themes &amp; Customization</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="assets/images/gluonx_overlay.png">
+        <img src="assets/images/gluonx_overlay.png" alt="GluonX In-Game Overlay">
+      </a><br>
+      <sub><strong>In-Game Overlay (Ctrl+Shift+O)</strong> — <em>Click to view full resolution</em></sub>
     </td>
   </tr>
 </table>
