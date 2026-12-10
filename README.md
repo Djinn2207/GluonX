@@ -4,7 +4,7 @@
   <p><sub><em>Pronounced "gloo-ON-iks"</em></sub></p>
   <p>
     <strong>All your games in one place.</strong><br>
-    A free, unified game launcher for Windows — available in English and Italian.
+    A free, unified game launcher for Windows, available in English and Italian.
   </p>
 
   <p>
