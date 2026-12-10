@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.11.1] - 2026-12-10
+
+### Changed
+- Steam games: if Steam is not running, GluonX starts it in the background (steam.exe -silent, tray only) and waits until it is ready before launching the game, so the Steam library window no longer opens. If Steam is already running nothing changes. Set the environment variable `GLUONX_STEAM_WINDOW=1` to get the previous behavior.
+
 ## [0.11.0] - 2026-12-09
 
 ### Added
