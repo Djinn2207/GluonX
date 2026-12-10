@@ -22,7 +22,7 @@
     </a>
   </p>
 
-  <p>
+<p>
     <a href="#features">Features</a> &nbsp;&middot;&nbsp;
     <a href="#screenshots">Screenshots</a> &nbsp;&middot;&nbsp;
     <a href="#installation">Installation</a> &nbsp;&middot;&nbsp;
@@ -30,6 +30,8 @@
     <a href="https://github.com/Djinn2207/GluonX/issues">Report a Bug</a>
   </p>
 </div>
+
+<br>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d5253363-b0aa-4ac1-9e0a-20d89303fcba" alt="GluonX preview" width="720">
