@@ -51,7 +51,7 @@
     </td>
     <td width="50%" valign="top">
       <strong>Big Picture Mode</strong><br>
-      Browse and launch your entire collection from the couch with a full-screen, controller-friendly interface.
+      Browse and launch your entire collection from the couch with a full-screen, controller-friendly interface. (ALPHA)
     </td>
   </tr>
   <tr>
