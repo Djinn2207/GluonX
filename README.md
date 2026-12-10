@@ -1,4 +1,5 @@
 <div align="center">
+  <br>
   <img src="assets/logo.svg" alt="GluonX logo" width="260">
   <h1>GluonX</h1>
   <p><sub><em>Pronounced "gloo-ON-iks"</em></sub></p>
