@@ -1,24 +1,50 @@
 # Changelog
 
-## [0.12.0] - 2026-12-12
+## [0.12.5] - 2026-12-12
 
-### New
-- **More stores:** games from Ubisoft Connect, the EA app and Xbox / PC Game Pass can now appear in your library. These three are new and have not been tested widely yet: if a game is missing or does not start, please [open an issue](https://github.com/Djinn2207/GluonX/issues).
-- **Borderless window:** remove the border of a running game and stretch it across the screen. Set the game to windowed mode at your desktop resolution first. You find it in the 3D settings, under the Window tab, and GluonX remembers your choice for each game. It does not work with games running as administrator.
-
-### Fixed
-- Games no longer disappear from the library when a store cannot be read or a drive is disconnected.
-- Uninstalled Steam, Epic and GOG games are now removed from the library. Play time and launch settings are kept.
-- A problem with one store no longer stops the scan of the others.
-- When a game cannot start, you now see why, including from the sidebar.
-- Play time is saved while you play, not only when the game closes.
-- Emulator downloads from GitHub are now verified before installation.
+### Added
+- Steam achievements in the game page, with names, descriptions and unlock dates.
+- By default they are read from the Steam files on this PC: no setup, works offline and with a private profile. They are as recent as the last Steam sync on this PC.
+- Optional sources: your own Steam Web API key, or your public profile (experimental: Steam may limit these requests).
+- Settings > Integrations: one page for the SteamGridDB key and the Steam achievement source.
 
 ### Changed
-- The installer now installs GluonX for the current user only, without administrator rights.
-- The battery charging icon in the overlay now matches your theme.
+- The "Game images" settings section is now part of "Integrations".
+
+## [0.12.0] - 2026-12-12
+
+### Release setup
+- The installer is per-user, offers English first, refuses downgrades and shows the freeware license.
+- Release builds are stripped and optimised; releases are created as drafts after the tests pass.
+
+### Added
+- Ubisoft Connect connector: installed games are read from the Windows registry and start through Ubisoft Connect.
+- EA app connector: games are found from their `installerdata.xml` and start through the EA app (Steam copies stay with Steam).
+- Xbox / PC Game Pass connector: installed games are read from the Windows apps and start without opening the Xbox app.
+- Quiet start of the store is used where the store supports it (Steam, Epic); the EA app and Ubisoft Connect have none.
+
+### Fixed
+- A Steam folder that cannot be reached (disk not connected, registry not readable, library not readable) is reported as a scan error instead of "no games", so Steam games no longer leave the library.
+- Launch errors of games started from the sidebar are shown in the sidebar.
+- A store that cannot be read, or a drive that is not connected, no longer makes games leave the library.
+- Emulator downloads from GitHub are checked against the published SHA-256.
+- A game that fails to start now shows the reason.
+- Steam, Epic and GOG games no longer installed leave the library (play time and profile are kept).
+- A store that fails to scan no longer stops the others.
+- Play time is saved while the game runs, not only when it closes.
+
+### Changed
+- Removing the GPU preference no longer depends on the Windows language; emulator titles are matched without language-specific words.
+- Borderless window setting moved from the overlay header to the 3D settings (new `Window` tab), available in the game page and in the overlay 3D panel, for any graphics card.
+- Overlay: the battery charging emoji is replaced by an SVG bolt that follows the theme.
+- The whole repository is now in English (code, comments, messages, scripts, documents). Italian lives only in the dictionaries `locales/it.ts`, `srv.ts` and `nv.ts`; the daemon and shell messages are translated for Italian users from `srv.ts`.
+- The language-badge script and workflow now have English names: `scripts/languages.ps1` (parameter `-Publish`) and the `Languages` workflow; the bar image is `assets/languages.svg`.
+
+### Added
+- `scripts/check-english.mjs` and an «English only» CI job that fail when Italian appears outside the dictionaries.
 
 **Upgrading:** if you installed an earlier version for all users of the PC, uninstall it before installing this one.
+
 ## [0.11.1] - 2026-12-10
 
 ### Changed
