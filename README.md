@@ -136,5 +136,5 @@ For the full list of acknowledgments and third-party resources, see [CREDITS.md]
     </sub>
   </p>
   <br>
-  <img src="assets/linguaggi.svg" alt="Languages">
+  <img src="assets/languages.svg" alt="Languages">
 </div>
