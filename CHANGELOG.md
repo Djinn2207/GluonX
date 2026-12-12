@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.12.0] - 2026-12-12
+
+### New
+- **More stores:** games from Ubisoft Connect, the EA app and Xbox / PC Game Pass can now appear in your library. These three are new and have not been tested widely yet: if a game is missing or does not start, please [open an issue](https://github.com/Djinn2207/GluonX/issues).
+- **Borderless window:** remove the border of a running game and stretch it across the screen. Set the game to windowed mode at your desktop resolution first. You find it in the 3D settings, under the Window tab, and GluonX remembers your choice for each game. It does not work with games running as administrator.
+
+### Fixed
+- Games no longer disappear from the library when a store cannot be read or a drive is disconnected.
+- Uninstalled Steam, Epic and GOG games are now removed from the library. Play time and launch settings are kept.
+- A problem with one store no longer stops the scan of the others.
+- When a game cannot start, you now see why, including from the sidebar.
+- Play time is saved while you play, not only when the game closes.
+- Emulator downloads from GitHub are now verified before installation.
+
+### Changed
+- The installer now installs GluonX for the current user only, without administrator rights.
+- The battery charging icon in the overlay now matches your theme.
+
+**Upgrading:** if you installed an earlier version for all users of the PC, uninstall it before installing this one.
 ## [0.11.1] - 2026-12-10
 
 ### Changed
