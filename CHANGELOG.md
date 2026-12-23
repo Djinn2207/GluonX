@@ -1,5 +1,27 @@
 # Changelog
 
+## [0.13.0] - 2026-12-23
+
+### Added
+- Offers page with the games that are free to keep on Steam, Epic and GOG, one section per store.
+- Free DLC is told apart from games and shows the game it requires.
+- Filters for stores, games and DLC; the choice is saved.
+- Upcoming free games on Epic.
+- Alerts for new free games: title bar bell, in-app message and system notification, checked at startup and every 3 hours, also from the tray. Each offer is announced once while it lasts.
+- Optional Epic account link to mark the games you already own (unofficial access; the session is stored unencrypted on this PC).
+- Prime Gaming section with a button that opens Amazon Luna.
+
+## [0.12.7] - 2026-12-22
+
+### Added
+- Warning on a suspended game that still holds more than 30% of the video memory.
+
+## [0.12.6] - 2026-12-22
+
+### Added
+- Suspend and resume a running game from its page and from the overlay (up to two suspended games). Suspended time is not counted as playtime.
+- Stop button next to "Running" on the game page.
+
 ## [0.12.5] - 2026-12-12
 
 ### Added
