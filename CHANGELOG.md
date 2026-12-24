@@ -1,5 +1,48 @@
 # Changelog
+## [0.14.0] - 2026-12-24
 
+### Added
+- Settings are organised in pages with a side menu and icons.
+- The Emulation page is a compact list of emulators with the selected one’s details beside it.
+- The library is backed up automatically on the first start of a new version.
+- A window shows what changed after an update.
+- Manual games with the same name are kept apart; titles are limited to 120 characters.
+- Background of the main window: the theme’s own, a solid color or a two-color gradient.
+- Backup and restore of library, playtime and settings in a single file.
+- Problem report: a text file with the version and the service logs.
+- Resolution and refresh rate are put back when a game closes.
+- Each theme keeps its own colors and background when you switch, until you reset them.
+- Clearer names for the color settings.
+- More theme colors can be changed: secondary text, top bars, sidebar, buttons, warnings and errors.
+- The sidebar tab can be dragged along its screen edge, or locked where it is.
+- Options to hide the sidebar tab during a game (it returns when the game is suspended) and over full screen apps, both on by default.
+
+### Fixed
+- Only one background service is started when several requests arrive together.
+- Errors of the background service are now written to its log, one whole line at a time.
+- A backup can no longer be saved over the library in use.
+- The boot screen texts now come from the translation dictionaries.
+- The sidebar sits flush with the screen edge unless an auto-hidden taskbar is on that side.
+
+## [0.13.1] - 2026-12-24
+
+### Added
+- Steam and GOG accounts in Settings → Account, with the account names shown there and in Offers.
+- Account section in Settings, where the Epic account is linked and unlinked.
+- The Steam account is now linked in Settings → Account (your own API key).
+- Optional GOG account link to mark the games you already own (unofficial access).
+- «In your library» for Steam: games found on this PC, or the whole library with your own API key.
+- Offers open in the Steam or Epic app when installed.
+- Notice when a store sign-in has expired.
+
+### Security
+- The Epic session is encrypted with the Windows user account.
+
+### Fixed
+- Statistics keep the sessions of manual games, ROMs and recomps after they are removed.
+- Owned Epic games are recognised also when the promotion lists them under other ids.
+- The installer closes the background service before replacing it.
+  
 ## [0.13.1] - 2026-12-24
 
 ### Added
