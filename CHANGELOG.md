@@ -42,25 +42,6 @@
 - Statistics keep the sessions of manual games, ROMs and recomps after they are removed.
 - Owned Epic games are recognised also when the promotion lists them under other ids.
 - The installer closes the background service before replacing it.
-  
-## [0.13.1] - 2026-12-24
-
-### Added
-- Steam and GOG accounts in Settings → Account, with the account names shown there and in Offers.
-- Account section in Settings, where the Epic account is linked and unlinked.
-- The Steam account is now linked in Settings → Account (your own API key).
-- Optional GOG account link to mark the games you already own (unofficial access).
-- «In your library» for Steam: games found on this PC, or the whole library with your own API key.
-- Offers open in the Steam or Epic app when installed.
-- Notice when a store sign-in has expired.
-
-### Security
-- The Epic session is encrypted with the Windows user account.
-
-### Fixed
-- Statistics keep the sessions of manual games, ROMs and recomps after they are removed.
-- Owned Epic games are recognised also when the promotion lists them under other ids.
-- The installer closes the background service before replacing it.
 
 ## [0.13.0] - 2026-12-23
 
