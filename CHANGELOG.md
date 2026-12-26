@@ -1,4 +1,25 @@
 # Changelog
+
+## GluonX 0.15.0
+
+### Added
+- Experimental in-game overlay, turned on per game, with pinned items and keyboard input.
+- Debug mode: developer tools open only after entering a code.
+
+### Changed
+- Game settings are organised in categories.
+
+### Removed
+- Per-game GPU power and clock limits.
+
+### Fixed
+- Saving the launch profile no longer turns off the borderless window.
+- The executable field in the game settings is one line tall again.
+
+### Known limitations
+- The controller is not blocked while the in-game overlay is open.
+- The in-game overlay injects code into the game: do not use it with anti-cheat or in multiplayer games you are not sure about.
+
 ## [0.14.0] - 2026-12-24
 
 ### Added
