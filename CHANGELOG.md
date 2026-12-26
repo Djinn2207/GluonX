@@ -1,6 +1,38 @@
 # Changelog
+## [0.17.0] - 2026-12-26
 
-## GluonX 0.15.0
+### Added
+- Big Picture has every section of the app, made for a controller: game page, library grid with search, on-screen keyboard, hold A for the menu and to move covers, cover size and background options.
+- File manager for the controller: copy, cut, paste, new folder, rename, move to the Recycle Bin. It also picks files, folders, backups and reports.
+- The right stick scrolls pages and lists.
+- Confirmation before leaving Big Picture.
+
+### Changed
+- Console style for the game page, Emulation, Recomp, Offers, Statistics and Settings; theme effects show in Big Picture too.
+
+### Fixed
+- A game started from Big Picture no longer opens behind it.
+- Big Picture: squeezed covers, cut rows, stretched round buttons, page windows under the bars, the keyboard losing the selection.
+
+## [0.16.0] - 2026-12-26
+
+### Added
+- Library sidebar, resizable, with drag and drop reordering shared with the cover grid, and its options in Settings → Appearance.
+- Emulation: add a game to a specific emulator, with launch presets.
+- Emulation: a Scan folder page (subfolders included) for ROMs, pick the console for each and copy or move them into GluonX.
+- Emulator details with developer, license, disk space and official website; an emulator can be removed without losing its saves.
+
+### Changed
+- New game page: compact header, tabs, actions in a "more" menu; the sidebar stays visible.
+- New emulation page: list against the edge with status icons, emulator sheet with Overview, Games and Setup tabs.
+- Animations for opening, closing and reordering the sidebar.
+- Emulation: the Folders page is now a small menu next to the title; added games are copied unless you choose to move them.
+- The main window starts at 1080x720 and cannot be made smaller, except on small screens.
+
+### Fixed
+- The on-screen sidebar no longer opens when an unrelated setting is changed.
+
+## [0.15.0] - 2026-12-26
 
 ### Added
 - Experimental in-game overlay, turned on per game, with pinned items and keyboard input.
